@@ -9,7 +9,7 @@ const FONT = 'Georgia, "Times New Roman", serif';
 
 export const DIFFICULTY_COLOURS = {
   easy: '#4caf50', medium: '#2196f3', hard: '#ff9800',
-  elite: '#e53935', master: '#9c27b0', grandmaster: '#212121',
+  elite: '#e53935', master: '#9c27b0', grandmaster: '#00acc1',
 };
 
 /**

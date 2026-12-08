@@ -1,1 +1,680 @@
-[]
+[
+  {
+    "id": "obsidian-cape",
+    "text": "Obsidian cape",
+    "difficulty": "easy",
+    "category": "Minigames",
+    "icons": [
+      "icons/Obsidian_cape.png"
+    ],
+    "wikiFiles": [
+      "Obsidian_cape.png"
+    ]
+  },
+  {
+    "id": "fighter-torso",
+    "text": "Fighter torso",
+    "difficulty": "easy",
+    "category": "Minigames",
+    "icons": [
+      "icons/Fighter_torso.png"
+    ],
+    "wikiFiles": [
+      "Fighter_torso.png"
+    ]
+  },
+  {
+    "id": "dragon-defender",
+    "text": "Dragon defender",
+    "difficulty": "easy",
+    "category": "Minigames",
+    "icons": [
+      "icons/Dragon_defender.png"
+    ],
+    "wikiFiles": [
+      "Dragon_defender.png"
+    ]
+  },
+  {
+    "id": "black-mask",
+    "text": "Black mask",
+    "difficulty": "easy",
+    "category": "Slayer",
+    "icons": [
+      "icons/Black_mask.png"
+    ],
+    "wikiFiles": [
+      "Black_mask.png"
+    ]
+  },
+  {
+    "id": "granite-maul",
+    "text": "Granite maul",
+    "difficulty": "easy",
+    "category": "Slayer",
+    "icons": [
+      "icons/Granite_maul.png"
+    ],
+    "wikiFiles": [
+      "Granite_maul.png"
+    ]
+  },
+  {
+    "id": "5-mole-claws",
+    "text": "5 mole claws",
+    "difficulty": "easy",
+    "category": "Bosses",
+    "icons": [
+      "icons/Mole_claw.png"
+    ],
+    "wikiFiles": [
+      "Mole_claw.png"
+    ]
+  },
+  {
+    "id": "any-pyromancer-outfit-piece",
+    "text": "Any Pyromancer outfit piece",
+    "difficulty": "easy",
+    "category": "Skilling",
+    "icons": [
+      "icons/Pyromancer_hood.png"
+    ],
+    "wikiFiles": [
+      "Pyromancer_hood.png"
+    ]
+  },
+  {
+    "id": "tome-of-fire",
+    "text": "Tome of fire",
+    "difficulty": "easy",
+    "category": "Skilling",
+    "icons": [
+      "icons/Tome_of_fire_(empty).png"
+    ],
+    "wikiFiles": [
+      "Tome_of_fire_(empty).png"
+    ]
+  },
+  {
+    "id": "bryophyta-s-essence",
+    "text": "Bryophyta's essence",
+    "difficulty": "easy",
+    "category": "Bosses",
+    "icons": [
+      "icons/Bryophyta's_essence.png"
+    ],
+    "wikiFiles": [
+      "Bryophyta's_essence.png"
+    ]
+  },
+  {
+    "id": "hill-giant-club",
+    "text": "Hill giant club",
+    "difficulty": "easy",
+    "category": "Bosses",
+    "icons": [
+      "icons/Hill_giant_club.png"
+    ],
+    "wikiFiles": [
+      "Hill_giant_club.png"
+    ]
+  },
+  {
+    "id": "fish-barrel",
+    "text": "Fish barrel",
+    "difficulty": "easy",
+    "category": "Skilling",
+    "icons": [
+      "icons/Fish_barrel.png"
+    ],
+    "wikiFiles": [
+      "Fish_barrel.png"
+    ]
+  },
+  {
+    "id": "abyssal-lantern",
+    "text": "Abyssal lantern",
+    "difficulty": "easy",
+    "category": "Skilling",
+    "icons": [
+      "icons/Abyssal_lantern.png"
+    ],
+    "wikiFiles": [
+      "Abyssal_lantern.png"
+    ]
+  },
+  {
+    "id": "any-barrows-item",
+    "text": "Any Barrows item",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Dharok's_helm.png",
+      "icons/Ahrim's_hood.png",
+      "icons/Karil's_coif.png",
+      "icons/Guthan's_helm.png"
+    ],
+    "wikiFiles": [
+      "Dharok's_helm.png",
+      "Ahrim's_hood.png",
+      "Karil's_coif.png",
+      "Guthan's_helm.png"
+    ]
+  },
+  {
+    "id": "dragon-pickaxe",
+    "text": "Dragon pickaxe",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Dragon_pickaxe.png"
+    ],
+    "wikiFiles": [
+      "Dragon_pickaxe.png"
+    ]
+  },
+  {
+    "id": "abyssal-whip",
+    "text": "Abyssal whip",
+    "difficulty": "medium",
+    "category": "Slayer",
+    "icons": [
+      "icons/Abyssal_whip.png"
+    ],
+    "wikiFiles": [
+      "Abyssal_whip.png"
+    ]
+  },
+  {
+    "id": "trident-of-the-seas",
+    "text": "Trident of the seas",
+    "difficulty": "medium",
+    "category": "Slayer",
+    "icons": [
+      "icons/Trident_of_the_seas.png"
+    ],
+    "wikiFiles": [
+      "Trident_of_the_seas.png"
+    ]
+  },
+  {
+    "id": "zenyte-shard",
+    "text": "Zenyte shard",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Zenyte_shard.png"
+    ],
+    "wikiFiles": [
+      "Zenyte_shard.png"
+    ]
+  },
+  {
+    "id": "occult-necklace",
+    "text": "Occult necklace",
+    "difficulty": "medium",
+    "category": "Slayer",
+    "icons": [
+      "icons/Occult_necklace.png"
+    ],
+    "wikiFiles": [
+      "Occult_necklace.png"
+    ]
+  },
+  {
+    "id": "tanzanite-fang",
+    "text": "Tanzanite fang",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Tanzanite_fang.png"
+    ],
+    "wikiFiles": [
+      "Tanzanite_fang.png"
+    ]
+  },
+  {
+    "id": "abyssal-dagger",
+    "text": "Abyssal dagger",
+    "difficulty": "medium",
+    "category": "Slayer",
+    "icons": [
+      "icons/Abyssal_dagger.png"
+    ],
+    "wikiFiles": [
+      "Abyssal_dagger.png"
+    ]
+  },
+  {
+    "id": "any-wilderness-ring",
+    "text": "Any Wilderness ring",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Ring_of_the_gods.png",
+      "icons/Treasonous_ring.png",
+      "icons/Tyrannical_ring.png"
+    ],
+    "wikiFiles": [
+      "Ring_of_the_gods.png",
+      "Treasonous_ring.png",
+      "Tyrannical_ring.png"
+    ]
+  },
+  {
+    "id": "crystal-armour-seed",
+    "text": "Crystal armour seed",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Crystal_armour_seed.png"
+    ],
+    "wikiFiles": [
+      "Crystal_armour_seed.png"
+    ]
+  },
+  {
+    "id": "saradomin-sword",
+    "text": "Saradomin sword",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Saradomin_sword.png"
+    ],
+    "wikiFiles": [
+      "Saradomin_sword.png"
+    ]
+  },
+  {
+    "id": "staff-of-the-dead",
+    "text": "Staff of the dead",
+    "difficulty": "medium",
+    "category": "Bosses",
+    "icons": [
+      "icons/Staff_of_the_dead.png"
+    ],
+    "wikiFiles": [
+      "Staff_of_the_dead.png"
+    ]
+  },
+  {
+    "id": "dragon-warhammer",
+    "text": "Dragon warhammer",
+    "difficulty": "hard",
+    "category": "Slayer",
+    "icons": [
+      "icons/Dragon_warhammer.png"
+    ],
+    "wikiFiles": [
+      "Dragon_warhammer.png"
+    ]
+  },
+  {
+    "id": "bandos-chestplate",
+    "text": "Bandos chestplate",
+    "difficulty": "hard",
+    "category": "Bosses",
+    "icons": [
+      "icons/Bandos_chestplate.png"
+    ],
+    "wikiFiles": [
+      "Bandos_chestplate.png"
+    ]
+  },
+  {
+    "id": "bandos-tassets",
+    "text": "Bandos tassets",
+    "difficulty": "hard",
+    "category": "Bosses",
+    "icons": [
+      "icons/Bandos_tassets.png"
+    ],
+    "wikiFiles": [
+      "Bandos_tassets.png"
+    ]
+  },
+  {
+    "id": "armadyl-crossbow",
+    "text": "Armadyl crossbow",
+    "difficulty": "hard",
+    "category": "Bosses",
+    "icons": [
+      "icons/Armadyl_crossbow.png"
+    ],
+    "wikiFiles": [
+      "Armadyl_crossbow.png"
+    ]
+  },
+  {
+    "id": "draconic-visage",
+    "text": "Draconic visage",
+    "difficulty": "hard",
+    "category": "Slayer",
+    "icons": [
+      "icons/Draconic_visage.png"
+    ],
+    "wikiFiles": [
+      "Draconic_visage.png"
+    ]
+  },
+  {
+    "id": "wyvern-visage",
+    "text": "Wyvern visage",
+    "difficulty": "hard",
+    "category": "Slayer",
+    "icons": [
+      "icons/Wyvern_visage.png"
+    ],
+    "wikiFiles": [
+      "Wyvern_visage.png"
+    ]
+  },
+  {
+    "id": "dragon-claws",
+    "text": "Dragon claws",
+    "difficulty": "hard",
+    "category": "Raids",
+    "icons": [
+      "icons/Dragon_claws.png"
+    ],
+    "wikiFiles": [
+      "Dragon_claws.png"
+    ]
+  },
+  {
+    "id": "dexterous-prayer-scroll",
+    "text": "Dexterous prayer scroll",
+    "difficulty": "hard",
+    "category": "Raids",
+    "icons": [
+      "icons/Dexterous_prayer_scroll.png"
+    ],
+    "wikiFiles": [
+      "Dexterous_prayer_scroll.png"
+    ]
+  },
+  {
+    "id": "avernic-defender-hilt",
+    "text": "Avernic defender hilt",
+    "difficulty": "hard",
+    "category": "Raids",
+    "icons": [
+      "icons/Avernic_defender_hilt.png"
+    ],
+    "wikiFiles": [
+      "Avernic_defender_hilt.png"
+    ]
+  },
+  {
+    "id": "voidwaker-hilt",
+    "text": "Voidwaker hilt",
+    "difficulty": "hard",
+    "category": "Bosses",
+    "icons": [
+      "icons/Voidwaker_hilt.png"
+    ],
+    "wikiFiles": [
+      "Voidwaker_hilt.png"
+    ]
+  },
+  {
+    "id": "twisted-buckler",
+    "text": "Twisted buckler",
+    "difficulty": "elite",
+    "category": "Raids",
+    "icons": [
+      "icons/Twisted_buckler.png"
+    ],
+    "wikiFiles": [
+      "Twisted_buckler.png"
+    ]
+  },
+  {
+    "id": "dragon-hunter-crossbow",
+    "text": "Dragon hunter crossbow",
+    "difficulty": "elite",
+    "category": "Raids",
+    "icons": [
+      "icons/Dragon_hunter_crossbow.png"
+    ],
+    "wikiFiles": [
+      "Dragon_hunter_crossbow.png"
+    ]
+  },
+  {
+    "id": "enhanced-crystal-weapon-seed",
+    "text": "Enhanced crystal weapon seed",
+    "difficulty": "elite",
+    "category": "Bosses",
+    "icons": [
+      "icons/Enhanced_crystal_weapon_seed.png"
+    ],
+    "wikiFiles": [
+      "Enhanced_crystal_weapon_seed.png"
+    ]
+  },
+  {
+    "id": "nightmare-staff",
+    "text": "Nightmare staff",
+    "difficulty": "elite",
+    "category": "Bosses",
+    "icons": [
+      "icons/Nightmare_staff.png"
+    ],
+    "wikiFiles": [
+      "Nightmare_staff.png"
+    ]
+  },
+  {
+    "id": "sanguinesti-staff",
+    "text": "Sanguinesti staff",
+    "difficulty": "elite",
+    "category": "Raids",
+    "icons": [
+      "icons/Sanguinesti_staff_(uncharged).png"
+    ],
+    "wikiFiles": [
+      "Sanguinesti_staff_(uncharged).png"
+    ]
+  },
+  {
+    "id": "masori-mask",
+    "text": "Masori mask",
+    "difficulty": "elite",
+    "category": "Raids",
+    "icons": [
+      "icons/Masori_mask.png"
+    ],
+    "wikiFiles": [
+      "Masori_mask.png"
+    ]
+  },
+  {
+    "id": "torva-full-helm",
+    "text": "Torva full helm",
+    "difficulty": "elite",
+    "category": "Bosses",
+    "icons": [
+      "icons/Torva_full_helm_(damaged).png"
+    ],
+    "wikiFiles": [
+      "Torva_full_helm_(damaged).png"
+    ]
+  },
+  {
+    "id": "justiciar-faceguard",
+    "text": "Justiciar faceguard",
+    "difficulty": "elite",
+    "category": "Raids",
+    "icons": [
+      "icons/Justiciar_faceguard.png"
+    ],
+    "wikiFiles": [
+      "Justiciar_faceguard.png"
+    ]
+  },
+  {
+    "id": "any-ancestral-robe-piece",
+    "text": "Any Ancestral robe piece",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Ancestral_hat.png",
+      "icons/Ancestral_robe_top.png",
+      "icons/Ancestral_robe_bottom.png"
+    ],
+    "wikiFiles": [
+      "Ancestral_hat.png",
+      "Ancestral_robe_top.png",
+      "Ancestral_robe_bottom.png"
+    ]
+  },
+  {
+    "id": "kodai-insignia",
+    "text": "Kodai insignia",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Kodai_insignia.png"
+    ],
+    "wikiFiles": [
+      "Kodai_insignia.png"
+    ]
+  },
+  {
+    "id": "ghrazi-rapier",
+    "text": "Ghrazi rapier",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Ghrazi_rapier.png"
+    ],
+    "wikiFiles": [
+      "Ghrazi_rapier.png"
+    ]
+  },
+  {
+    "id": "elder-maul",
+    "text": "Elder maul",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Elder_maul.png"
+    ],
+    "wikiFiles": [
+      "Elder_maul.png"
+    ]
+  },
+  {
+    "id": "osmumten-s-fang",
+    "text": "Osmumten's fang",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Osmumten's_fang.png"
+    ],
+    "wikiFiles": [
+      "Osmumten's_fang.png"
+    ]
+  },
+  {
+    "id": "lightbearer",
+    "text": "Lightbearer",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Lightbearer.png"
+    ],
+    "wikiFiles": [
+      "Lightbearer.png"
+    ]
+  },
+  {
+    "id": "elidinis-ward",
+    "text": "Elidinis' ward",
+    "difficulty": "master",
+    "category": "Raids",
+    "icons": [
+      "icons/Elidinis'_ward.png"
+    ],
+    "wikiFiles": [
+      "Elidinis'_ward.png"
+    ]
+  },
+  {
+    "id": "twisted-bow",
+    "text": "Twisted bow",
+    "difficulty": "grandmaster",
+    "category": "Raids",
+    "icons": [
+      "icons/Twisted_bow.png"
+    ],
+    "wikiFiles": [
+      "Twisted_bow.png"
+    ]
+  },
+  {
+    "id": "scythe-of-vitur",
+    "text": "Scythe of vitur",
+    "difficulty": "grandmaster",
+    "category": "Raids",
+    "icons": [
+      "icons/Scythe_of_vitur_(uncharged).png"
+    ],
+    "wikiFiles": [
+      "Scythe_of_vitur_(uncharged).png"
+    ]
+  },
+  {
+    "id": "tumeken-s-shadow",
+    "text": "Tumeken's shadow",
+    "difficulty": "grandmaster",
+    "category": "Raids",
+    "icons": [
+      "icons/Tumeken's_shadow_(uncharged).png"
+    ],
+    "wikiFiles": [
+      "Tumeken's_shadow_(uncharged).png"
+    ]
+  },
+  {
+    "id": "sanguine-ornament-kit",
+    "text": "Sanguine ornament kit",
+    "difficulty": "grandmaster",
+    "category": "Raids",
+    "icons": [
+      "icons/Sanguine_ornament_kit.png"
+    ],
+    "wikiFiles": [
+      "Sanguine_ornament_kit.png"
+    ]
+  },
+  {
+    "id": "any-boss-pet",
+    "text": "Any boss pet",
+    "difficulty": "grandmaster",
+    "category": "Pets",
+    "icons": [],
+    "wikiFiles": []
+  },
+  {
+    "id": "any-boss-jar",
+    "text": "Any boss jar",
+    "difficulty": "grandmaster",
+    "category": "Bosses",
+    "icons": [],
+    "wikiFiles": []
+  },
+  {
+    "id": "holy-ornament-kit",
+    "text": "Holy ornament kit",
+    "difficulty": "grandmaster",
+    "category": "Raids",
+    "icons": [
+      "icons/Holy_ornament_kit.png"
+    ],
+    "wikiFiles": [
+      "Holy_ornament_kit.png"
+    ]
+  }
+]

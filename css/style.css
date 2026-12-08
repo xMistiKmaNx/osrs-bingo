@@ -10,7 +10,7 @@ label.check { flex-direction: row; align-items: center; gap: 6px; }
 .row { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; }
 input[type=text], input:not([type]), select, input[type=number] { background: #15120d; color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 6px; font: inherit; }
 fieldset { border: 1px solid var(--line); border-radius: 6px; }
-.mix { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.mix { display: grid; grid-template-columns: 1fr; gap: 6px; }
 .mix label { flex-direction: row; align-items: center; justify-content: space-between; }
 .mix input { width: 56px; }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
@@ -26,3 +26,4 @@ canvas { width: 100%; max-width: 900px; height: auto; border-radius: 6px; cursor
 .cell-panel h2 { margin: 0; font-size: 1.1rem; color: var(--gold); }
 footer { padding: 16px 24px; opacity: .75; font-size: .85rem; }
 footer a { color: var(--gold); }
+[hidden] { display: none !important; }

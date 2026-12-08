@@ -1,0 +1,33 @@
+name: Suggest a tile
+description: Suggest a new tile for the bingo board
+title: "Tile: "
+labels: [tile suggestion]
+body:
+  - type: input
+    id: text
+    attributes:
+      label: Tile text
+      description: What the tile says, e.g. "Dragon warhammer" or "Any Barrows item"
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options: [Easy, Medium, Hard, Elite, Master, Grandmaster]
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: e.g. Bosses, Raids, Slayer, Skilling, Minigames, Pets
+  - type: input
+    id: wiki
+    attributes:
+      label: OSRS Wiki link
+      description: Link to the item or boss page, so we can find the right picture
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
