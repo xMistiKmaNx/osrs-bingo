@@ -1,0 +1,28 @@
+:root { --bg: #1e1a14; --panel: #2e271c; --text: #f3e7c9; --gold: #ffcf3f; --line: #5a4630; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.4 system-ui, sans-serif; }
+header h1 { margin: 0; padding: 16px 24px; color: var(--gold); font-family: Georgia, serif; font-size: 1.6rem; }
+main { display: grid; grid-template-columns: 320px 1fr; gap: 24px; padding: 0 24px 24px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+.controls, .cell-panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; }
+label.check { flex-direction: row; align-items: center; gap: 6px; }
+.row { display: flex; gap: 10px; align-items: end; flex-wrap: wrap; }
+input[type=text], input:not([type]), select, input[type=number] { background: #15120d; color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 6px; font: inherit; }
+fieldset { border: 1px solid var(--line); border-radius: 6px; }
+.mix { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.mix label { flex-direction: row; align-items: center; justify-content: space-between; }
+.mix input { width: 56px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+button { background: #4a3c28; color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 8px 12px; font: inherit; cursor: pointer; }
+button.primary { background: #8a6a1f; color: #fff; }
+button:disabled { opacity: .5; cursor: default; }
+.message { min-height: 1.4em; margin: 0; color: #ff9b8a; }
+.message.ok { color: #a5d6a7; }
+.preview { display: flex; flex-direction: column; gap: 10px; }
+canvas { width: 100%; max-width: 900px; height: auto; border-radius: 6px; cursor: pointer; }
+.hint { margin: 0; opacity: .7; }
+.cell-panel { max-width: 900px; }
+.cell-panel h2 { margin: 0; font-size: 1.1rem; color: var(--gold); }
+footer { padding: 16px 24px; opacity: .75; font-size: .85rem; }
+footer a { color: var(--gold); }
